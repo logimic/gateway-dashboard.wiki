@@ -14,7 +14,6 @@
 
 # Scenarios
 
-Scipts:
 - **script0.js** (default)
   - no face - no light
   - face1 male - blue
