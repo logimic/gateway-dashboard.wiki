@@ -42,8 +42,8 @@ Load **script3.js** which ensures following gateway logic:
 # Gateway Manager for loadign scenarios
 
 1. Open your internet browser
-2. Type adress **http://IP:8181** where IP is the address of your gateway in network.
-3.  
+2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. Please check your one.
+3. You see Gateway Manager dashboard 
 
 
 # Software Setup
