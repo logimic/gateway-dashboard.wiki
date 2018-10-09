@@ -14,6 +14,12 @@
 
 # Scenarios
 
+## Distinguish my family - **script0.js** (default)
+- If the system detects no face the light is off.
+- If the system detects female face it switch light to the red.
+- If the system detects male face it switch light to the blue.
+- If the system detects more people it switch light to green.
+
 - **script0.js** (default)
   - no face - no light
   - face1 male - blue
