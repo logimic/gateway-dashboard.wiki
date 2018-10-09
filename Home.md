@@ -35,11 +35,17 @@ When somebody approaches your door you want to provide nice light You probably k
 - If the system detects any face it switches on green light.
 
 ## Kids light - **script2.js**
+
+Green light is turned on when any kid appears. 
+
 - If the system detects no face the light is off.
 - If the system detects any face equal or over 23 the light is off.
 - If the system detects any face below 23 age it turns on green light.
 
 ## Party event - **script3.js**
+
+Turn all all of it when somebody appears :)
+
 - If the system detects no face the light is off.
 - If the system detects any face it turns on all colors.
 
