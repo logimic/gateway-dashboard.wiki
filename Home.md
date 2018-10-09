@@ -1,6 +1,6 @@
 # System Scenarios
 
-## Distinguish my family
+## Recognize my family
 
 Many customers like their personal light profile. If you have tried color bulb at home you might know how annoying is manual switching to you profile anytime when anybody else used his own. Our system recognizes you and automatically selects your profile.
 
