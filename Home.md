@@ -15,12 +15,16 @@ Load **script0.js** which ensures following gateway logic:
 
 When somebody approaches your door you want to provide nice light You probably know automatic move detectors switching lights on. ...unfortunately also always when dog, cat or even wind makes any movement. Smart system turns light on only when person approaches your doors.
 
+Load **script1.js** which ensures following gateway logic:
+
 - If the system detects no face the light is off.
 - If the system detects any face it switches on green light.
 
 ## Kids light - **script2.js**
 
 Green light is turned on when any kid appears. 
+
+Load **script2.js** which ensures following gateway logic:
 
 - If the system detects no face the light is off.
 - If the system detects any face equal or over 23 the light is off.
@@ -29,6 +33,8 @@ Green light is turned on when any kid appears.
 ## Party event - **script3.js**
 
 Turn all all of it when somebody appears :)
+
+Load **script3.js** which ensures following gateway logic:
 
 - If the system detects no face the light is off.
 - If the system detects any face it turns on all colors.
