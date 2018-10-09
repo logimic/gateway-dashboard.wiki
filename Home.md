@@ -24,12 +24,12 @@
 - If the system detects no face the light is off.
 - If the system detects any face it switches on green light.
 
+## Kids light scenario - **script2.js**
+- If the system detects no face the light is off.
+- If the system detects any face equal or over 23 the light is off.
+- If the system detects any face below 23 age it turns on green light.
 
-- **script2.js**
-  - no face - no light
-  - any face above ore equal age 23 - no light
-  - any face bellow age 23 - green
-- **script3.js**
-  - all colours on regardless faces
-- **script4.js**
-  - all colours off regardless faces
+## Party event scenario - **script3.js**
+- If the system detects no face the light is off.
+- If the system detects any face it turns on all colors.
+
