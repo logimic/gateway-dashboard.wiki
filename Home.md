@@ -1,6 +1,6 @@
 # System Scenarios
 
-## Recognize my family
+## 1 Recognize my family
 
 Many customers like their personal light profile. If you have tried color bulb at home you might know how annoying is manual switching to you profile anytime when anybody else used his own. Our system recognizes you and automatically selects your profile.
 
@@ -11,7 +11,7 @@ Load **script0.js** which ensures following gateway logic:
 - If the system detects male face it switch light to the blue.
 - If the system detects more people it switch light to green.
 
-## Welcome light
+## 2 Welcome light
 
 When somebody approaches your door you want to provide nice light You probably know automatic move detectors switching lights on. ...unfortunately also always when dog, cat or even wind makes any movement. Smart system turns light on only when person approaches your doors.
 
@@ -20,7 +20,7 @@ Load **script1.js** which ensures following gateway logic:
 - If the system detects no face the light is off.
 - If the system detects any face it switches on green light.
 
-## Kids light
+## 3 Kids light
 
 Green light is turned on when any kid appears. 
 
@@ -30,7 +30,7 @@ Load **script2.js** which ensures following gateway logic:
 - If the system detects any face equal or over 23 the light is off.
 - If the system detects any face below 23 age it turns on green light.
 
-## Party event
+## 4 Party event
 
 Turn all all of it when somebody appears :)
 
