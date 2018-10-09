@@ -65,6 +65,7 @@ The dashboard indicates a behavior of your home automatization.
 
 3. You will see **Open Edge Gateway Manager** dashboard 
 
+![image](https://user-images.githubusercontent.com/27553492/46699836-4b0b1180-cc1b-11e8-9a83-c737e9f1eca1.png)
 
 # Software Setup
 
