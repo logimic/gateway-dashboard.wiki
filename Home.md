@@ -77,7 +77,11 @@ The dashboard indicates a behavior of your home automatization.
 
 ## 3. Gateway Manager
 
+Detail installation instructions [you can find here](https://github.com/logimic/gateway-manager)
+
 ## 4. Gateway Dashboard
+
+Detail installation instructions [you can find here](https://github.com/logimic/gateway-dashboard)
 
 # Run the system
 
