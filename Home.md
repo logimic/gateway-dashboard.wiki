@@ -27,7 +27,9 @@ Many customers like their personal light profile. If you have tried color bulb a
 - If the system detects male face it switch light to the blue.
 - If the system detects more people it switch light to green.
 
-## Just turn light - **script1.js**
+## welcome light - **script1.js**
+
+
 - If the system detects no face the light is off.
 - If the system detects any face it switches on green light.
 
