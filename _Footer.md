@@ -1,6 +1,6 @@
 ## Software Setup
 
-### 1. Open Edge Gateway
+### 1. [Open Edge Gateway](https://github.com/logimic/gateway-dashboard/wiki#1-open-edge-gateway)
 
 ### 2. IQRF Gateway Daemon
 
