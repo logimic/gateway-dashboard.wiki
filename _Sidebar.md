@@ -1,4 +1,5 @@
-## Software Setup
+### [System Scenarios](https://github.com/logimic/gateway-dashboard/wiki#system-scenarios)
+### Software Setup
 
 ## Hardware setup
 
