@@ -1,4 +1,5 @@
 ### [System Scenarios](https://github.com/logimic/gateway-dashboard/wiki#system-scenarios)
+### [Gateway Manager for loading scenarios](https://github.com/logimic/gateway-dashboard/wiki#gateway-manager-for-loadign-scenarios)
 ### Software Setup
 
 ## Hardware setup
