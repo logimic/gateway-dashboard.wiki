@@ -63,9 +63,11 @@ The dashboard indicates a behavior of your home automatization.
 
 2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. Please check your one.
 
-3. You will see **Open Edge Gateway Manager** dashboard 
+3. You will see **Gateway Dashboard** screen. 
 
 ![image](https://user-images.githubusercontent.com/27553492/46699836-4b0b1180-cc1b-11e8-9a83-c737e9f1eca1.png)
+
+4. You can switch skin between **Male**, **Female** and **Adaptive**. The last one will ensure that the dashboard will be changed by recognized face.
 
 # Software Setup
 
