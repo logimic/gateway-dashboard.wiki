@@ -1,26 +1,10 @@
-# Software Setup
-
-## 1. Open Edge Gateway
-
-## 2. IQRF Gateway Daemon
-
-## 3. Gateway Manager
-
-## 4. Gateway Dashboard
-
-# Run the system
-
-run script...
-
-# Hardware setup
-
-## 1. [LED strips HW setup](https://github.com/logimic/gateway-dashboard/wiki/LED-strip-hardware-setup)
-
-# Scenarios
+# System Scenarios
 
 ## Distinguish my family - **script0.js** (default)
 
 Many customers like their personal light profile. If you have tried color bulb at home you might know how annoying is manual switching to you profile anytime when anybody else used his own. Our system recognizes you and automatically selects your profile.
+
+Load **script0.js** which ensures following gateway logic:
 
 - If the system detects no face the light is off.
 - If the system detects female face it switch light to the red.
@@ -49,3 +33,22 @@ Turn all all of it when somebody appears :)
 - If the system detects no face the light is off.
 - If the system detects any face it turns on all colors.
 
+
+
+# Software Setup
+
+## 1. Open Edge Gateway
+
+## 2. IQRF Gateway Daemon
+
+## 3. Gateway Manager
+
+## 4. Gateway Dashboard
+
+# Run the system
+
+run script...
+
+# Hardware setup
+
+## 1. [LED strips HW setup](https://github.com/logimic/gateway-dashboard/wiki/LED-strip-hardware-setup)
