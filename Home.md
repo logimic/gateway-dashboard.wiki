@@ -32,7 +32,7 @@ Load **script2.js** which ensures following gateway logic:
 
 ## 4 Party event
 
-Turn all all of it when somebody appears :)
+Turn it all when somebody appears :)
 
 Load **script3.js** which ensures following gateway logic:
 
