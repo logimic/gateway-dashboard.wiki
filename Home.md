@@ -12,3 +12,6 @@
 
 ### 1. [LED strips HW setup](https://github.com/logimic/gateway-dashboard/wiki/LED-strip-hardware-setup)
 
+## Scenarios
+
+> 
