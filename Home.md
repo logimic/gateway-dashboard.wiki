@@ -45,9 +45,15 @@ Load **script3.js** which ensures following gateway logic:
 2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. Please check your one.
 3. You will see Gateway Manager dashboard 
 
-![image](https://user-images.githubusercontent.com/27553492/46699133-3299f780-cc19-11e8-83f0-c8432ae028fc.png)
+![image](https://user-images.githubusercontent.com/27553492/46699343-c66bc380-cc19-11e8-9203-3ed7d862f176.png)
 
-4. Please verify the green indication of connection to gateway. If the off-line is indicated the gateway is off.
+4. Please verify the green indication of connection to gateway in the right corner. If the off-line is indicated the gateway is off.
+
+5. Verify the **Gateway** control is selected.
+
+6. Then you can select available scenarios from drop-down list. The scenario code you can see and edit on the left side in **Scenario** window.
+
+7. Click **Submit** and you chosen scenario is immediately loaded to the gateway. No restarts needed, gateway immediately changes its behavior.
 
 # Software Setup
 
