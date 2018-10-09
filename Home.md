@@ -27,8 +27,9 @@ Many customers like their personal light profile. If you have tried color bulb a
 - If the system detects male face it switch light to the blue.
 - If the system detects more people it switch light to green.
 
-## welcome light - **script1.js**
+## Welcome light - **script1.js**
 
+When somebody approaches your door you want to provide nice light You probably know automatic move detectors switching lights on. ...unfortunately also always when dog, cat or even wind makes any movement.   
 
 - If the system detects no face the light is off.
 - If the system detects any face it switches on green light.
