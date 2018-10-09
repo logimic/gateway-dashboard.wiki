@@ -20,7 +20,7 @@ run script...
 
 ## Distinguish my family - **script0.js** (default)
 
-Many customers like their personal light profile. If you have tried color bulb at home you might know how annoying is manual switching to you profile. We bring automatic light profile selection by
+Many customers like their personal light profile. If you have tried color bulb at home you might know how annoying is manual switching to you profile anytime when anybody else used his own. Our system recognizes you and automatically selects your profile.
 
 - If the system detects no face the light is off.
 - If the system detects female face it switch light to the red.
