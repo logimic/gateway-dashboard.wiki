@@ -43,8 +43,11 @@ Load **script3.js** which ensures following gateway logic:
 
 1. Open your internet browser
 2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. Please check your one.
-3. You see Gateway Manager dashboard 
+3. You will see Gateway Manager dashboard 
 
+![image](https://user-images.githubusercontent.com/27553492/46699133-3299f780-cc19-11e8-83f0-c8432ae028fc.png)
+
+4. Please verify the green indication of connection to gateway. If the off-line is indicated the gateway is off.
 
 # Software Setup
 
