@@ -10,6 +10,7 @@
 
 # Run the system
 
+run script...
 
 # Hardware setup
 
