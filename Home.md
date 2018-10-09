@@ -18,22 +18,22 @@ run script...
 
 # Scenarios
 
-## Distinguish my family scenario - **script0.js** (default)
+## Distinguish my family - **script0.js** (default)
 - If the system detects no face the light is off.
 - If the system detects female face it switch light to the red.
 - If the system detects male face it switch light to the blue.
 - If the system detects more people it switch light to green.
 
-## Turn light scenario - **script1.js**
+## Just turn light - **script1.js**
 - If the system detects no face the light is off.
 - If the system detects any face it switches on green light.
 
-## Kids light scenario - **script2.js**
+## Kids light - **script2.js**
 - If the system detects no face the light is off.
 - If the system detects any face equal or over 23 the light is off.
 - If the system detects any face below 23 age it turns on green light.
 
-## Party event scenario - **script3.js**
+## Party event - **script3.js**
 - If the system detects no face the light is off.
 - If the system detects any face it turns on all colors.
 
