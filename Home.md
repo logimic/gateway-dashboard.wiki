@@ -55,6 +55,17 @@ Load **script3.js** which ensures following gateway logic:
 
 7. Click **Submit** and you chosen scenario is immediately loaded to the gateway. No restarts needed, gateway immediately changes its behavior.
 
+# Gateway Dashboard
+
+The dashboard indicates a behavior of your home automatization.
+
+1. Open your internet browser
+
+2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. Please check your one.
+
+3. You will see **Open Edge Gateway Manager** dashboard 
+
+
 # Software Setup
 
 ## 1. Open Edge Gateway
