@@ -39,6 +39,11 @@ Load **script3.js** which ensures following gateway logic:
 - If the system detects no face the light is off.
 - If the system detects any face it turns on all colors.
 
+# Gateway Manager for loadign scenarios
+
+1. Open your internet browser
+2. Type adress **http://IP:8181** where IP is the address of your gateway in network.
+3.  
 
 
 # Software Setup
