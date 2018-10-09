@@ -1,6 +1,6 @@
 ## Software Setup
 
-### 1. Open edge Gateway
+### 1. Open Edge Gateway
 
 ### 2. IQRF Gateway Daemon
 
