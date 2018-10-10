@@ -9,15 +9,14 @@ Close all open terminal window by Ctrl-C or by **x** icon
 ## Notes
 * Another way how to run gateway
   * Open Terminal and start `$ sudo /home/upsquared/logimic/deploy/start.sh`
+* or
   * or launch all necessary components individually from Terminal windows:
-  - `$ /home/upsquared/logimic/deploy/www/start.sh`
-  - `$ sudo /home/upsquared/logimic/deploy/iqrf-gateway-daemon/start.sh`
-  - wait cca 20 sec to daemon initialization
-  - `$ sudo /home/upsquared/logimic/deploy/oegw/daemon/start.sh`
+    - `$ /home/upsquared/logimic/deploy/www/start.sh`
+    - `$ sudo /home/upsquared/logimic/deploy/iqrf-gateway-daemon/start.sh`
+    - wait cca 20 sec to daemon initialization
+    - `$ sudo /home/upsquared/logimic/deploy/oegw/daemon/start.sh`
 
 It is necessary to use `sudo` as we didn't solve yet user access to GPIO ports and SPI used by IQRF DCTR72 (coordinator) installed inside UP2 case. You can see links to web applications on the desktop.
-
-
 
 # Smart Gateway with artificial intelligence
 
