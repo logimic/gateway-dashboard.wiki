@@ -1,8 +1,6 @@
-
-# Intelligent Gateway Demo
-
 <img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png" width="300"/> <img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png" width="300"/> 
 
+# Intelligent Gateway Demo
 ## Run Open Edge Gateway
 
 ### Start
