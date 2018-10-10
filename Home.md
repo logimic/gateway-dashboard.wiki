@@ -1,12 +1,7 @@
 
 # Intelligent Gateway Demo
 
-<img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png" width="200"/> <img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png" width="200"/> 
-
-|  |  |
-|--|--|
-|![image](https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png)   |  ![image2](https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png) | 
-
+<img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png" width="300"/> <img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png" width="300"/> 
 
 ## Run Open Edge Gateway
 
