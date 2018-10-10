@@ -1,5 +1,11 @@
-# Hardware setup
+# Open Edge Gateway demo architecture
 
+## SW components
+- **http server** providing access to **gateway-dashboard/manager** web applications
+- **iqrf-gateway-daemon** is build from Beta sources. (Release packages running as a system daemon shall be published by IQRF Tech in 28.10.2018)
+- **oegw** is prototype of Logimic Open Edge Gateway. As one of running components there is FaceRecognition using existing face recognition libraries already installed on the machine
+
+## Hardware components
 - UP2
 - camera
 - keybord + mouse (not provided)
