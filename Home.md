@@ -1,3 +1,15 @@
+# Hardware setup
+
+- UP2
+- camera
+- keybord + mouse (not provided)
+- USB wifi stick (can be removed in case of wired Ethernet connection)
+- LED driver (see general note bellow) + Power source 230V/12V + RGB LED strip
+- Three IQRF  DCTR72 devices
+  - 1st installed in UP2 as coordinator nadr=0
+  - 2nd installed in DK-EVAL-04A board inside LED driver nadr=1
+  - 3rd installed in DK-EVAL-04A board nadr=2 
+
 # Run Open Edge Gateway
 
 ## Start
@@ -106,16 +118,5 @@ Detail installation instructions [you can find here](https://github.com/logimic/
 
 run script...
 
-# Hardware setup
 
-List of components:
-- UP2
-- camera
-- keybord + mouse (not provided)
-- USB wifi stick (can be removed in case of wired Ethernet connection)
-- LED driver (see general note bellow) + Power source 230V/12V + RGB LED strip
-- Three IQRF  DCTR72 devices
-  - 1st installed in UP2 as coordinator nadr=0
-  - 2nd installed in DK-EVAL-04A board inside LED driver nadr=1
-  - 3rd installed in DK-EVAL-04A board nadr=2 
 
