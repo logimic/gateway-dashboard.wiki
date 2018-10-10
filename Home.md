@@ -1,6 +1,11 @@
-![image](https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png)
 
-![image2](https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png)
+
+
+
+|   |   |
+|---|---|
+|![image](https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png)   |  ![image2](https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png) | 
+
 
 # Run Open Edge Gateway
 
