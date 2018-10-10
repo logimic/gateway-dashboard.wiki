@@ -114,9 +114,10 @@ Detail installation instructions [you can find here](https://github.com/logimic/
 
 Detail installation instructions [you can find here](https://github.com/logimic/gateway-dashboard)
 
-# Run the system
-
-run script...
-
+# General notes to demo - important!!!
+- LED colors switching affects face recognition. LED shouldn't shine directly to camera angle of view. In such case it may lead to oscillating of gender model => e.g. man in read, female in blue and vice versa, when switching logic is set to change color according gender probability.
+- UP2 machine works very hard when processing face recognition. DCTR72 installed in UP2 case measures temperature near or above 57 °C after 10 minutes. We recommend to install external fan on the case to keep long term running.
+- LED driver controller is quick and dirty prototype done in hurry. We hadn't time to design appropriate PCB so it's done in DYI way. It is not necessary to open it and it would be placed rather somewhere behind the scene. Used DK-EVAL-04A board is inside the box turned on and its battery is from time to time automatically charged from  from 12V LED power source. 
+- The second  DK-EVAL-04A board with DCTR72 (marked as 2) can be placed somewhere to measure indoor temperature. It shall be charged (by ordinary Android phone charger) from time to time as it  has RF receiver on all the time without any consumption optimalisation. We didn't measure how long it survives. 
 
 
