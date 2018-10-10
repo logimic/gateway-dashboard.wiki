@@ -3,7 +3,7 @@
 Launch StartOegwDemo shortcut  (preferred way).
 
 **You can also run it via command line**
-* Open Terminal and start `sudo /home/upsquared/logimic/deploy/start.sh`
+* Open Terminal and start `$ sudo /home/upsquared/logimic/deploy/start.sh`
 * or launch all necessary components individually from Terminal windows:
   - `/home/upsquared/logimic/deploy/www/start.sh`
   - `sudo /home/upsquared/logimic/deploy/iqrf-gateway-daemon/start.sh`
