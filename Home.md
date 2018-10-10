@@ -15,7 +15,7 @@ in gateway Ubuntu system launch **StartOegwDemo** shortcut. It opens terminal wi
 ### Quit
 Close all open terminal window by Ctrl-C or by **x** icon
 
-## Notes
+### Notes
 * Another way how to run gateway
   * Open Terminal and start `$ sudo /home/upsquared/logimic/deploy/start.sh`
 * or launch all necessary components individually from Terminal windows:
@@ -26,9 +26,9 @@ Close all open terminal window by Ctrl-C or by **x** icon
 
 It is necessary to use `sudo` as we didn't solve yet user access to GPIO ports and SPI used by IQRF DCTR72 (coordinator) installed inside UP2 case. You can see links to web applications on the desktop.
 
-# Manage Gateway Scenarios 
+## Manage Gateway Scenarios 
 
-## 1. Recognize my family
+### 1. Recognize my family
 
 Many customers like their personal light profile. If you have tried color bulb at home you might know how annoying is manual switching to you profile anytime when anybody else used his own. Our system recognizes you and automatically selects your profile.
 
@@ -39,7 +39,7 @@ Load **script0.js** which ensures following gateway logic:
 - If the system detects male face it switch light to the blue.
 - If the system detects more people it switch light to green.
 
-## 2. Welcome light
+### 2. Welcome light
 
 When somebody approaches your door you want to provide nice light You probably know automatic move detectors switching lights on. ...unfortunately also always when dog, cat or even wind makes any movement. Smart system turns light on only when person approaches your doors.
 
@@ -48,7 +48,7 @@ Load **script1.js** which ensures following gateway logic:
 - If the system detects no face the light is off.
 - If the system detects any face it switches on green light.
 
-## 3. Kids light
+### 3. Kids light
 
 Green light is turned on when any kid appears. 
 
@@ -58,7 +58,7 @@ Load **script2.js** which ensures following gateway logic:
 - If the system detects any face equal or over 23 the light is off.
 - If the system detects any face below 23 age it turns on green light.
 
-## 4. Party event
+### 4. Party event
 
 Turn it all when somebody appears :)
 
@@ -67,7 +67,7 @@ Load **script3.js** which ensures following gateway logic:
 - If the system detects no face the light is off.
 - If the system detects any face it turns on all colors.
 
-# Gateway Manager for loadign scenarios
+## Gateway Manager for loadign scenarios
 
 1. Open your internet browser on any computer/tablet in network.
 2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. _**Please enter your real IP address.**_
@@ -85,7 +85,7 @@ Load **script3.js** which ensures following gateway logic:
 
 8. [Any issue, need reinstall, need update...](https://github.com/logimic/gateway-manager) 
 
-# Gateway Dashboard
+## Gateway Dashboard
 
 The dashboard indicates a behavior of your home automatization.
 
@@ -99,9 +99,9 @@ The dashboard indicates a behavior of your home automatization.
 
 4. You can switch skin between **Male**, **Female** and **Adaptive**. The last one will ensure that the dashboard will be changed by recognized face.
 
-# Demo architecture
+## Demo architecture
 
-## SW components
+### SW components
 
 - **oegw** is prototype of **Logimic Open Edge Gateway**. As one of running components there is FaceRecognition using existing face recognition libraries already installed on the machine without any changes.
 - **iqrf-gateway-daemon** is build from Beta sources. (Release packages running as a system daemon shall be published by IQRF Tech in 28.10.2018)
@@ -109,7 +109,7 @@ The dashboard indicates a behavior of your home automatization.
 - **gateway-manager** is tool for loading scenarios remotely via web browser. [More here..](https://github.com/logimic/gateway-manager)
 - **gateway-dashboard** displays gateway data remotely via web browser. [More here..](https://github.com/logimic/gateway-dashboard)
 
-## Hardware components
+### Hardware components
 - UP2
 - camera
 - keybord + mouse (not provided)
@@ -120,7 +120,7 @@ The dashboard indicates a behavior of your home automatization.
   - 2nd installed in DK-EVAL-04A board inside LED driver nadr=1
   - 3rd installed in DK-EVAL-04A board nadr=2 
 
-## General notes to demo - important!!!
+### General notes to demo - important!!!
 
 - All software is installed, ensure right hardware connection.
 - LED colors switching affects face recognition. **LED shouldn't shine directly to camera** angle of view. In such case it may lead to oscillating of gender model => e.g. man in read, female in blue and vice versa, when switching logic is set to change color according gender probability.
