@@ -1,7 +1,7 @@
 
 # Intelligent Gateway Demo
 
-<img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png" width="425"/> <img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png" width="425"/> 
+<img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png" width="200"/> <img src="https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png" width="200"/> 
 
 |  |  |
 |--|--|
