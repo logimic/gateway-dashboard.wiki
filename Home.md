@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/27553492/46768314-0a2cfe80-cce8-11e8-8dc3-e8fdbb625b43.png)
+
 # Run Open Edge Gateway
 
 ## Start
