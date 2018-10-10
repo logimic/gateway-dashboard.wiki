@@ -1,3 +1,22 @@
+# Run Open Edge Gateway
+
+## oegw demo start
+You have these posibilities
+- launch StartOegwDemo shortcut  (preferred way)
+- or open Terminal and start `sudo /home/upsquared/logimic/deploy/start.sh`
+- or launch all necessary components individually from Terminal windows:
+  - `/home/upsquared/logimic/deploy/www/start.sh`
+  - `sudo /home/upsquared/logimic/deploy/iqrf-gateway-daemon/start.sh`
+  - wait cca 20 sec to daemon initialization
+  - `sudo /home/upsquared/logimic/deploy/oegw/daemon/start.sh`
+
+It is necessary to use `sudo` as we didn't solve yet user access to GPIO ports and SPI used by IQRF DCTR72 (coordinator) installed inside UP2 case
+
+You can see links to web applications on the desktop.
+
+## oeqw demo quit
+To quit the demo just close all open terminal window by Ctrl-C or by **x** icon
+
 # Smart Gateway with artificial intelligence
 
 ## 1. Recognize my family
