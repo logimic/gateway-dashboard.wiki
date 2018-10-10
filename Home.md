@@ -1,10 +1,10 @@
 # Run Open Edge Gateway
 
-## oegw demo start
-You have these posibilities
-- launch StartOegwDemo shortcut  (preferred way)
-- or open Terminal and start `sudo /home/upsquared/logimic/deploy/start.sh`
-- or launch all necessary components individually from Terminal windows:
+Launch StartOegwDemo shortcut  (preferred way).
+
+**You can also run it via command line**
+* Open Terminal and start `sudo /home/upsquared/logimic/deploy/start.sh`
+* or launch all necessary components individually from Terminal windows:
   - `/home/upsquared/logimic/deploy/www/start.sh`
   - `sudo /home/upsquared/logimic/deploy/iqrf-gateway-daemon/start.sh`
   - wait cca 20 sec to daemon initialization
