@@ -1,7 +1,7 @@
 # Run Open Edge Gateway
 
 ## Start
-Run gateway and in its Ubuntu system launch **StartOegwDemo** shortcut. It opens terminal windows.
+in gateway Ubuntu system launch **StartOegwDemo** shortcut. It opens terminal windows.
 
 ## Quit
 Close all open terminal window by Ctrl-C or by **x** icon
