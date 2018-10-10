@@ -7,12 +7,12 @@
 |![image](https://github.com/logimic/gateway-dashboard/blob/master/src/theme/IOT-logo.png)   |  ![image2](https://github.com/logimic/gateway-dashboard/blob/master/src/theme/Logimic_logo_full.png) | 
 
 
-# Run Open Edge Gateway
+## Run Open Edge Gateway
 
-## Start
+### Start
 in gateway Ubuntu system launch **StartOegwDemo** shortcut. It opens terminal windows.
 
-## Quit
+### Quit
 Close all open terminal window by Ctrl-C or by **x** icon
 
 ## Notes
