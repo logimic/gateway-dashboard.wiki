@@ -1,9 +1,12 @@
 # Open Edge Gateway demo architecture
 
 ## SW components
+
 - **oegw** is prototype of **Logimic Open Edge Gateway**. As one of running components there is FaceRecognition using existing face recognition libraries already installed on the machine without any changes.
 - **iqrf-gateway-daemon** is build from Beta sources. (Release packages running as a system daemon shall be published by IQRF Tech in 28.10.2018)
 - **Local Web server** providing http access to **gateway-dashboard** and **gateway-manager**. https://www.npmjs.com/package/local-web-server
+- **gateway-manager** is tool for loading scenarios remotely via web browser. [More here..](https://github.com/logimic/gateway-manager)
+- **gateway-dashboard** displays gateway data remotely via web browser. [More here..](https://github.com/logimic/gateway-dashboard)
 
 ## Hardware components
 - UP2
