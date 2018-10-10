@@ -29,7 +29,7 @@ Close all open terminal window by Ctrl-C or by **x** icon
 
 It is necessary to use `sudo` as we didn't solve yet user access to GPIO ports and SPI used by IQRF DCTR72 (coordinator) installed inside UP2 case. You can see links to web applications on the desktop.
 
-# Smart Gateway with artificial intelligence
+# Manage Gateway Scenaros 
 
 ## 1. Recognize my family
 
