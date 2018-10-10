@@ -1,8 +1,8 @@
-#### [System Scenarios](https://github.com/logimic/gateway-dashboard/wiki#system-scenarios)
+#### [Run Open Edge Gateway](https://github.com/logimic/gateway-dashboard/wiki#run-open-edge-gateway)
+#### [Manage Gateway Scenarios](https://github.com/logimic/gateway-dashboard/wiki#manage-gateway-scenarios)
 #### [Gateway Manager for loading scenarios](https://github.com/logimic/gateway-dashboard/wiki#gateway-manager-for-loadign-scenarios)
 #### [Gateway Dashboard](https://github.com/logimic/gateway-dashboard/wiki#gateway-dashboard)
-#### Software Setup
-#### Hardware setup
+#### [Demo Architecture](https://github.com/logimic/gateway-dashboard/wiki#demo-architecture)
 #### UP Board
 
 * [UP Squared product](http://www.up-board.org/upsquared/)
