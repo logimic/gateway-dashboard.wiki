@@ -6,7 +6,8 @@ Launch **StartOegwDemo** shortcut  (preferred way). it opens terminal windows.
 ## Quit
 Close all open terminal window by Ctrl-C or by **x** icon
 
-**Othe roptions via command line**
+## Notes
+1. You also have another way how to run gateway
 * Open Terminal and start `$ sudo /home/upsquared/logimic/deploy/start.sh`
 * or launch all necessary components individually from Terminal windows:
   - `$ /home/upsquared/logimic/deploy/www/start.sh`
@@ -16,8 +17,7 @@ Close all open terminal window by Ctrl-C or by **x** icon
 
 It is necessary to use `sudo` as we didn't solve yet user access to GPIO ports and SPI used by IQRF DCTR72 (coordinator) installed inside UP2 case. You can see links to web applications on the desktop.
 
-## oeqw demo quit
-To quit the demo just close all open terminal window by Ctrl-C or by **x** icon
+
 
 # Smart Gateway with artificial intelligence
 
