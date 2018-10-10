@@ -1,6 +1,6 @@
 # Run Open Edge Gateway
 
-Launch StartOegwDemo shortcut  (preferred way).
+Launch **StartOegwDemo** shortcut  (preferred way).
 
 **You can also run it via command line**
 * Open Terminal and start `$ sudo /home/upsquared/logimic/deploy/start.sh`
@@ -10,9 +10,7 @@ Launch StartOegwDemo shortcut  (preferred way).
   - wait cca 20 sec to daemon initialization
   - `sudo /home/upsquared/logimic/deploy/oegw/daemon/start.sh`
 
-It is necessary to use `sudo` as we didn't solve yet user access to GPIO ports and SPI used by IQRF DCTR72 (coordinator) installed inside UP2 case
-
-You can see links to web applications on the desktop.
+It is necessary to use `sudo` as we didn't solve yet user access to GPIO ports and SPI used by IQRF DCTR72 (coordinator) installed inside UP2 case. You can see links to web applications on the desktop.
 
 ## oeqw demo quit
 To quit the demo just close all open terminal window by Ctrl-C or by **x** icon
