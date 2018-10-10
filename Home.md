@@ -95,6 +95,8 @@ Load **script3.js** which ensures following gateway logic:
 
 7. Click **Submit** and you chosen scenario is immediately loaded to the gateway. No restarts needed, gateway immediately changes its behavior.
 
+8. [Any issue, need reinstall, need update...](https://github.com/logimic/gateway-manager) 
+
 # Gateway Dashboard
 
 The dashboard indicates a behavior of your home automatization.
