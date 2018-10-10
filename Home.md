@@ -113,6 +113,7 @@ The dashboard indicates a behavior of your home automatization.
 
 ## General notes to demo - important!!!
 
+- All software is installed, ensure right hardware connection.
 - LED colors switching affects face recognition. **LED shouldn't shine directly to camera** angle of view. In such case it may lead to oscillating of gender model => e.g. man in read, female in blue and vice versa, when switching logic is set to change color according gender probability.
 - UP2 machine works very hard when processing face recognition. DCTR72 installed in UP2 case measures temperature near or above 57 °C after 10 minutes. **We recommend to install external fan** on the case to keep long term running.
 - LED driver controller is **quick and dirty prototype for demo purposes only!** Do not open hardware box. It would be installed behind the scene. Used DK-EVAL-04A board is inside the box turned on and its battery is from time to time automatically charged from  from 12V LED power source. 
