@@ -89,12 +89,12 @@ Load **script3.js** which ensures following gateway logic:
 # Gateway Manager for loadign scenarios
 
 1. Open your internet browser on gateway or any other computer/tablet in network.
-2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. _**Please enter your actual current address.**_
+2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. _**Please enter your real IP address.**_
 3. You will see **Open Edge Gateway Manager** dashboard 
 
 ![image](https://user-images.githubusercontent.com/27553492/46699343-c66bc380-cc19-11e8-9203-3ed7d862f176.png)
 
-4. Please verify the green indication of connection to gateway in the right corner. If the off-line is indicated the gateway is off.
+4. Please verify the green indication of connection to gateway in the right corner. If the off-line is indicated the gateway is off or inaccessible via network.
 
 5. Verify the **Gateway** control is selected.
 
@@ -110,7 +110,7 @@ The dashboard indicates a behavior of your home automatization.
 
 1. Open your internet browser on gateway or any other computer/tablet in network.
 
-2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. _**Please enter your actual current address.**_
+2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. _**Please enter your real IP address.**_
 
 3. You will see **Gateway Dashboard** screen. 
 
