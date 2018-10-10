@@ -9,8 +9,7 @@ Close all open terminal window by Ctrl-C or by **x** icon
 ## Notes
 * Another way how to run gateway
   * Open Terminal and start `$ sudo /home/upsquared/logimic/deploy/start.sh`
-* or
-  * or launch all necessary components individually from Terminal windows:
+* or launch all necessary components individually from Terminal windows:
     - `$ /home/upsquared/logimic/deploy/www/start.sh`
     - `$ sudo /home/upsquared/logimic/deploy/iqrf-gateway-daemon/start.sh`
     - wait cca 20 sec to daemon initialization
