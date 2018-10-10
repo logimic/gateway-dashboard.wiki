@@ -90,7 +90,7 @@ The dashboard indicates a behavior of your home automatization.
 
 4. You can switch skin between **Male**, **Female** and **Adaptive**. The last one will ensure that the dashboard will be changed by recognized face.
 
-# Open Edge Gateway demo architecture
+# Demo architecture
 
 ## SW components
 
