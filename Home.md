@@ -1,31 +1,3 @@
-# Open Edge Gateway demo architecture
-
-## SW components
-
-- **oegw** is prototype of **Logimic Open Edge Gateway**. As one of running components there is FaceRecognition using existing face recognition libraries already installed on the machine without any changes.
-- **iqrf-gateway-daemon** is build from Beta sources. (Release packages running as a system daemon shall be published by IQRF Tech in 28.10.2018)
-- **Local Web server** providing http access to **gateway-dashboard** and **gateway-manager**. https://www.npmjs.com/package/local-web-server
-- **gateway-manager** is tool for loading scenarios remotely via web browser. [More here..](https://github.com/logimic/gateway-manager)
-- **gateway-dashboard** displays gateway data remotely via web browser. [More here..](https://github.com/logimic/gateway-dashboard)
-
-## Hardware components
-- UP2
-- camera
-- keybord + mouse (not provided)
-- USB wifi stick (can be removed in case of wired Ethernet connection)
-- LED driver (see general note bellow) + Power source 230V/12V + RGB LED strip
-- Three IQRF  DCTR72 devices
-  - 1st installed in UP2 as coordinator nadr=0
-  - 2nd installed in DK-EVAL-04A board inside LED driver nadr=1
-  - 3rd installed in DK-EVAL-04A board nadr=2 
-
-## General notes to demo - important!!!
-
-- LED colors switching affects face recognition. **LED shouldn't shine directly to camera** angle of view. In such case it may lead to oscillating of gender model => e.g. man in read, female in blue and vice versa, when switching logic is set to change color according gender probability.
-- UP2 machine works very hard when processing face recognition. DCTR72 installed in UP2 case measures temperature near or above 57 °C after 10 minutes. **We recommend to install external fan** on the case to keep long term running.
-- LED driver controller is **quick and dirty prototype for demo purposes only!** Do not open hardware box. It would be installed behind the scene. Used DK-EVAL-04A board is inside the box turned on and its battery is from time to time automatically charged from  from 12V LED power source. 
-- The second  DK-EVAL-04A board with DCTR72 (marked as 2) can be placed somewhere to measure indoor temperature. It shall be charged (by ordinary Android phone charger) from time to time as it has RF receiver on all the time without any consumption optimalisation. We didn't measure how long it survives. 
-
 # Run Open Edge Gateway
 
 ## Start
@@ -118,5 +90,31 @@ The dashboard indicates a behavior of your home automatization.
 
 4. You can switch skin between **Male**, **Female** and **Adaptive**. The last one will ensure that the dashboard will be changed by recognized face.
 
+# Open Edge Gateway demo architecture
 
+## SW components
+
+- **oegw** is prototype of **Logimic Open Edge Gateway**. As one of running components there is FaceRecognition using existing face recognition libraries already installed on the machine without any changes.
+- **iqrf-gateway-daemon** is build from Beta sources. (Release packages running as a system daemon shall be published by IQRF Tech in 28.10.2018)
+- **Local Web server** providing http access to **gateway-dashboard** and **gateway-manager**. https://www.npmjs.com/package/local-web-server
+- **gateway-manager** is tool for loading scenarios remotely via web browser. [More here..](https://github.com/logimic/gateway-manager)
+- **gateway-dashboard** displays gateway data remotely via web browser. [More here..](https://github.com/logimic/gateway-dashboard)
+
+## Hardware components
+- UP2
+- camera
+- keybord + mouse (not provided)
+- USB wifi stick (can be removed in case of wired Ethernet connection)
+- LED driver (see general note bellow) + Power source 230V/12V + RGB LED strip
+- Three IQRF  DCTR72 devices
+  - 1st installed in UP2 as coordinator nadr=0
+  - 2nd installed in DK-EVAL-04A board inside LED driver nadr=1
+  - 3rd installed in DK-EVAL-04A board nadr=2 
+
+## General notes to demo - important!!!
+
+- LED colors switching affects face recognition. **LED shouldn't shine directly to camera** angle of view. In such case it may lead to oscillating of gender model => e.g. man in read, female in blue and vice versa, when switching logic is set to change color according gender probability.
+- UP2 machine works very hard when processing face recognition. DCTR72 installed in UP2 case measures temperature near or above 57 °C after 10 minutes. **We recommend to install external fan** on the case to keep long term running.
+- LED driver controller is **quick and dirty prototype for demo purposes only!** Do not open hardware box. It would be installed behind the scene. Used DK-EVAL-04A board is inside the box turned on and its battery is from time to time automatically charged from  from 12V LED power source. 
+- The second  DK-EVAL-04A board with DCTR72 (marked as 2) can be placed somewhere to measure indoor temperature. It shall be charged (by ordinary Android phone charger) from time to time as it has RF receiver on all the time without any consumption optimalisation. We didn't measure how long it survives. 
 
