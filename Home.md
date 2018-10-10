@@ -82,7 +82,7 @@ Load **script3.js** which ensures following gateway logic:
 # Gateway Manager for loadign scenarios
 
 1. Open your internet browser
-2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. **_Please check your actual current address.**_
+2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. _**Please enter your actual current address.**_
 3. You will see **Open Edge Gateway Manager** dashboard 
 
 ![image](https://user-images.githubusercontent.com/27553492/46699343-c66bc380-cc19-11e8-9203-3ed7d862f176.png)
@@ -103,27 +103,13 @@ The dashboard indicates a behavior of your home automatization.
 
 1. Open your internet browser
 
-2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. Please check your one.
+2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. _**Please enter your actual current address.**_
 
 3. You will see **Gateway Dashboard** screen. 
 
 ![image](https://user-images.githubusercontent.com/27553492/46699836-4b0b1180-cc1b-11e8-9a83-c737e9f1eca1.png)
 
 4. You can switch skin between **Male**, **Female** and **Adaptive**. The last one will ensure that the dashboard will be changed by recognized face.
-
-# Software Setup
-
-## 1. Open Edge Gateway
-
-## 2. IQRF Gateway Daemon
-
-## 3. Gateway Manager
-
-Detail installation instructions [you can find here](https://github.com/logimic/gateway-manager)
-
-## 4. Gateway Dashboard
-
-Detail installation instructions [you can find here](https://github.com/logimic/gateway-dashboard)
 
 # General notes to demo - important!!!
 - LED colors switching affects face recognition. **LED shouldn't shine directly to camera** angle of view. In such case it may lead to oscillating of gender model => e.g. man in read, female in blue and vice versa, when switching logic is set to change color according gender probability.
