@@ -1,6 +1,10 @@
 # Run Open Edge Gateway
 
-Launch **StartOegwDemo** shortcut  (preferred way).
+## Start
+Launch **StartOegwDemo** shortcut  (preferred way). it opens terminal windows.
+
+## Quit
+Close all open terminal window by Ctrl-C or by **x** icon
 
 **Othe roptions via command line**
 * Open Terminal and start `$ sudo /home/upsquared/logimic/deploy/start.sh`
