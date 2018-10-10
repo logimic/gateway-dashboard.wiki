@@ -82,7 +82,7 @@ Load **script3.js** which ensures following gateway logic:
 # Gateway Manager for loadign scenarios
 
 1. Open your internet browser
-2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. Please check your one.
+2. Type address **http://192.168.1.1:8181** where **192.168.1.1** is the IP address of your gateway in network. **_Please check your actual current address.**_
 3. You will see **Open Edge Gateway Manager** dashboard 
 
 ![image](https://user-images.githubusercontent.com/27553492/46699343-c66bc380-cc19-11e8-9203-3ed7d862f176.png)
